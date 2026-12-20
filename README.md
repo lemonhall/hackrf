@@ -33,3 +33,7 @@
 ## 合规提示
 
 请只接收你有权接收、且当地法律允许的无线电信号；涉及业务通信、隐私内容的解码/监听可能违法。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
